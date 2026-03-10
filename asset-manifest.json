@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/shehryar-apologyy/static/css/main.96beb26f.css",
+    "main.js": "/shehryar-apologyy/static/js/main.56d1e5fb.js",
+    "static/js/453.0ffd84f9.chunk.js": "/shehryar-apologyy/static/js/453.0ffd84f9.chunk.js",
+    "index.html": "/shehryar-apologyy/index.html",
+    "main.96beb26f.css.map": "/shehryar-apologyy/static/css/main.96beb26f.css.map",
+    "main.56d1e5fb.js.map": "/shehryar-apologyy/static/js/main.56d1e5fb.js.map",
+    "453.0ffd84f9.chunk.js.map": "/shehryar-apologyy/static/js/453.0ffd84f9.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.96beb26f.css",
+    "static/js/main.56d1e5fb.js"
+  ]
+}
